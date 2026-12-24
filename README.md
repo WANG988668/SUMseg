@@ -3,7 +3,7 @@ Official PyTorch implementation of SUMseg for lightweight maritime semantic segm
 
 ## Updates
 
-- **2026-12-24** — The [SUMseg model weights for LaRS](Weights/LaRS/SUMseg_LaRS.onnx) are now publicly available in ONNX format.
+- **2026-12-24** — The SUMseg model weights for LaRS are now available in the `Weights/LaRS/` folder.
 
 ## Code Release
 
